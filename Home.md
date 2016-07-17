@@ -16,4 +16,4 @@ Whenever the user takes a selfie, the image data is stored in some permanent way
 
 Because the user wants to take selfies periodically over a long period of time, the app creates and sets an Alarm that fires roughly once every twenty seconds. In a real app, this would most likely be set to a longer period, such as once per day. We will fire the alarms roughly every two minutes to make assessment easier. When one of these alarms fires, a notification area notification should be placed in the notification area, as shown below.
 
-![screen](https://pp.vk.me/c622216/v622216356/299d8/xgQqDFqGcic.jpg)
+![screen](http://pp.vk.me/c630430/v630430356/3a32a/MqBWe5SgLn0.jpg)
